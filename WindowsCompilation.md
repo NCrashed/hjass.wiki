@@ -50,6 +50,8 @@ The easy part:
 
 1) `git clone https://github.com/NCrashed/hjass`
 
-2) `cabal configure --ghc-options="-pgml g++"` The parameter is important, unless you would get voodoo linker errors (no libstdc++ is passed to linker).
+2) `cabal install --dependencies-only --enable-tests`
 
-3) `cabal test`
+3) `cabal configure --ghc-options="-pgml g++"` The parameter is important, unless you would get voodoo linker errors (no libstdc++ is passed to linker).
+
+4) `cabal test`
