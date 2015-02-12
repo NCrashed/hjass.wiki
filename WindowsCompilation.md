@@ -1,7 +1,9 @@
 This page describes a way that only helped me to compile hjass under Windows 7 x86_64 using Haskell Platform 2014.2.0.0 and MinGW.
 
 Actually Haskell Platform goes with its own MinGW inside, but I use following sheme:
+
 1) Install MinGW+MSYS first to get cute terminal
+
 2) Install Haskell Platform, it would override location of gcc and other building tools
 
 Building LLVM
